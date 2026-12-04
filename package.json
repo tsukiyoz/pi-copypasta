@@ -1,0 +1,17 @@
+{
+  "name": "pi-copypasta",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Paste images and local files into Pi",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tsukiyoz/pi-copypasta.git"
+  },
+  "keywords": ["pi-package", "clipboard", "attachments"],
+  "files": ["index.js", "src/attachments.js", "CHANGELOG.md"],
+  "engines": { "node": ">=22.19.0" },
+  "scripts": { "test": "node --test", "test:tui": "python3 scripts/test-tui.py" },
+  "peerDependencies": { "@earendil-works/pi-tui": "*" },
+  "pi": { "extensions": ["./index.js"] }
+}
