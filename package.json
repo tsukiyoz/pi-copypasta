@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "description": "Paste images and local files into Pi",
+  "license": "MIT",
   "type": "module",
   "repository": {
     "type": "git",

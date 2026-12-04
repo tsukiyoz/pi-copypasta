@@ -2,8 +2,8 @@
 
 ## GitHub first
 
-1. Add the chosen open-source license as `LICENSE` and set the matching SPDX expression in `package.json`. Keep any required third-party notices if code or substantial snippets were reused.
-2. Confirm that `package.json`, `CHANGELOG.md` and the README install example use the intended release version. Check that the working tree contains no personal clipboard examples, session logs or credentials.
+1. Confirm that `LICENSE` and the SPDX expression in `package.json` agree. Keep any required third-party notices if code or substantial snippets were reused.
+2. Confirm that `package.json` and `CHANGELOG.md` use the intended release version. Check that the working tree contains no personal clipboard examples, session logs or credentials.
 3. Run the automated checks. The TUI test needs Python 3, Pi and a Unix PTY; it does not call a model. In a real terminal, also try pasting a screenshot, copying multiple Finder files, dragging a file with spaces in its name, and removing an attachment before sending. Use synthetic fixtures.
 
    ```sh

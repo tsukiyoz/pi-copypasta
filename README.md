@@ -6,13 +6,13 @@ Paste clipboard screenshots, or drag local files and folders into the [Pi](https
 
 Requires Pi 1.7 or later, running on Node.js 22.19 or later. The plugin works in Pi's interactive terminal UI, in both fullscreen and regular mode.
 
-Install the `v0.1.0` release from GitHub once the tag is published:
+Install from GitHub:
 
 ```sh
-pi install git:github.com/tsukiyoz/pi-copypasta@v0.1.0
+pi install git:github.com/tsukiyoz/pi-copypasta
 ```
 
-Start Pi, or run `/reload` in an open session. To remove the plugin, run `pi remove git:github.com/tsukiyoz/pi-copypasta@v0.1.0` and reload. The tag pins this version; to upgrade, remove the old source and install the new tag. There is no npm release yet.
+Start Pi, or run `/reload` in an open session. To update, run `pi update git:github.com/tsukiyoz/pi-copypasta`. To uninstall, run `pi remove git:github.com/tsukiyoz/pi-copypasta` and reload. There is no npm release yet.
 
 To try a local checkout without changing your installed plugins, run this from the repository:
 
@@ -55,4 +55,4 @@ npm run test:tui
 
 The TUI smoke test requires `pi` and Python 3 on `PATH` and a Unix PTY. It exercises both Pi modes with a fake clipboard and intercepts messages before any model request. When reporting a paste issue, include your Pi, OS and terminal versions, TUI mode, and the way you pasted. Use a synthetic screenshot or file instead of private clipboard contents.
 
-See [CHANGELOG.md](CHANGELOG.md) for release notes and [RELEASING.md](RELEASING.md) for the release checklist.
+See [CHANGELOG.md](CHANGELOG.md) for release notes and [RELEASING.md](RELEASING.md) for the release checklist. Copypasta is licensed under the [MIT License](LICENSE).
